@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="logo.svg" width="112" height="112" alt="Logo Carport-Planer">
+
 # Carport-Planer Zaunecke
+
+</div>
 
 Interaktive 3D-Planung für einen Carport auf der grauen Pflasterfläche an der Zaunecke,
 mit Option Photovoltaik, Wallbox und Wechselrichter sowie einer Kostenschätzung.
